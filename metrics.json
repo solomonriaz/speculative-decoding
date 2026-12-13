@@ -1,0 +1,161 @@
+{
+  "setup": {
+    "device": "mps",
+    "machine": "arm64",
+    "target": "gpt2-large",
+    "prompts": 12,
+    "new_tokens_per_prompt": 128,
+    "dtype": "float32"
+  },
+  "baseline_greedy": {
+    "tokens_per_second": 22.5
+  },
+  "greedy": {
+    "gpt2_k1": {
+      "draft": "gpt2",
+      "k": 1,
+      "acceptance_rate": 0.8399,
+      "tokens_per_target_call": 1.84,
+      "tokens_per_second": 29.3,
+      "speedup": 1.301,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k2": {
+      "draft": "gpt2",
+      "k": 2,
+      "acceptance_rate": 0.7722,
+      "tokens_per_target_call": 2.53,
+      "tokens_per_second": 35.6,
+      "speedup": 1.584,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k3": {
+      "draft": "gpt2",
+      "k": 3,
+      "acceptance_rate": 0.6943,
+      "tokens_per_target_call": 3.04,
+      "tokens_per_second": 38.1,
+      "speedup": 1.695,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k4": {
+      "draft": "gpt2",
+      "k": 4,
+      "acceptance_rate": 0.6498,
+      "tokens_per_target_call": 3.54,
+      "tokens_per_second": 41.5,
+      "speedup": 1.842,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k5": {
+      "draft": "gpt2",
+      "k": 5,
+      "acceptance_rate": 0.5848,
+      "tokens_per_target_call": 3.89,
+      "tokens_per_second": 34.1,
+      "speedup": 1.515,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k6": {
+      "draft": "gpt2",
+      "k": 6,
+      "acceptance_rate": 0.5496,
+      "tokens_per_target_call": 4.2,
+      "tokens_per_second": 32.1,
+      "speedup": 1.426,
+      "identical_to_baseline": "12/12"
+    },
+    "gpt2_k8": {
+      "draft": "gpt2",
+      "k": 8,
+      "acceptance_rate": 0.4739,
+      "tokens_per_target_call": 4.71,
+      "tokens_per_second": 32.4,
+      "speedup": 1.442,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k1": {
+      "draft": "distilgpt2",
+      "k": 1,
+      "acceptance_rate": 0.7523,
+      "tokens_per_target_call": 1.75,
+      "tokens_per_second": 29.5,
+      "speedup": 1.313,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k2": {
+      "draft": "distilgpt2",
+      "k": 2,
+      "acceptance_rate": 0.6669,
+      "tokens_per_target_call": 2.32,
+      "tokens_per_second": 28.8,
+      "speedup": 1.279,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k3": {
+      "draft": "distilgpt2",
+      "k": 3,
+      "acceptance_rate": 0.5654,
+      "tokens_per_target_call": 2.67,
+      "tokens_per_second": 30.0,
+      "speedup": 1.332,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k4": {
+      "draft": "distilgpt2",
+      "k": 4,
+      "acceptance_rate": 0.5088,
+      "tokens_per_target_call": 3.01,
+      "tokens_per_second": 36.2,
+      "speedup": 1.607,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k5": {
+      "draft": "distilgpt2",
+      "k": 5,
+      "acceptance_rate": 0.4568,
+      "tokens_per_target_call": 3.23,
+      "tokens_per_second": 36.1,
+      "speedup": 1.607,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k6": {
+      "draft": "distilgpt2",
+      "k": 6,
+      "acceptance_rate": 0.4061,
+      "tokens_per_target_call": 3.41,
+      "tokens_per_second": 35.7,
+      "speedup": 1.586,
+      "identical_to_baseline": "12/12"
+    },
+    "distilgpt2_k8": {
+      "draft": "distilgpt2",
+      "k": 8,
+      "acceptance_rate": 0.348,
+      "tokens_per_target_call": 3.69,
+      "tokens_per_second": 32.1,
+      "speedup": 1.429,
+      "identical_to_baseline": "12/12"
+    }
+  },
+  "baseline_sampling_t1": {
+    "tokens_per_second": 19.9
+  },
+  "sampling_t1": {
+    "gpt2_k2": {
+      "acceptance_rate": 0.5474,
+      "tokens_per_second": 22.5,
+      "speedup": 1.134
+    },
+    "gpt2_k4": {
+      "acceptance_rate": 0.4478,
+      "tokens_per_second": 23.6,
+      "speedup": 1.189
+    },
+    "gpt2_k6": {
+      "acceptance_rate": 0.3177,
+      "tokens_per_second": 23.6,
+      "speedup": 1.188
+    }
+  }
+}
