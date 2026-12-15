@@ -1,5 +1,7 @@
 # speculative-decoding
 
+[![tests](https://github.com/solomonriaz/speculative-decoding/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/speculative-decoding/actions/workflows/tests.yml)
+
 Speculative decoding written from scratch in PyTorch: a small GPT-2
 drafts k tokens, and GPT-2 Large checks all of them in one forward pass.
 It includes the exact acceptance rule from Leviathan et al. and Chen et
