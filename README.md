@@ -8,6 +8,11 @@ It includes the exact acceptance rule from Leviathan et al. and Chen et
 al. (2023), hand-managed KV caches that roll back on rejection, and a
 benchmark on an Apple M4 (MPS, float32).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Drafting four tokens at a time is fastest. no drafting 22.5; 1 token ahead 29.3; 2 tokens ahead 35.6; 3 tokens ahead 38.1; 4 tokens ahead 41.5; 6 tokens ahead 32.1; 8 tokens ahead 32.4">
+</picture>
+
 ## Results
 
 From `metrics.json`, written by `python benchmark.py`: 12 prompts,
