@@ -34,9 +34,11 @@ runs at 22.5 tokens/s.
 token-for-token identical to plain decoding (`identical_to_baseline`).
 
 Sampling at temperature 1 accepts fewer drafts (44.8% at k=4), so the
-gain shrinks to 1.19× (19.9 → 23.6 tokens/s). The sampled tokens still
-follow GPT-2 Large's distribution exactly; `tests/test_verify.py` checks
-this over 200,000 simulated draws.
+gain shrinks to 1.19× (19.9 → 23.6 tokens/s). The acceptance rule is
+proven to keep GPT-2 Large's distribution exactly. `tests/test_verify.py`
+checks the code for that rule on a toy case, not on the GPT-2 models:
+one drafted token from a 6-token vocabulary, where 200,000 draws match
+the target probabilities to within 0.005.
 
 Speedup peaks at k=4. Past that, drafting costs more than the extra
 accepted tokens save, and gpt2 beats the smaller distilgpt2 because it
